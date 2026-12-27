@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Light · A lighthouse mystery</title><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="row between page">
+  <div class="brand row"><img src="/logo.svg" width="40" height="40" alt="">Last Light</div>
+  <div class="row"><button id="journal"><i data-icon="book"></i>Journal <span id="total">0</span></button><button id="restart" aria-label="Restart story" title="Restart story"><i data-icon="reset"></i></button></div>
+</div></header>
+<main class="page">
+  <div class="row between subhead"><span class="row"><span class="gold">◆</span> A lighthouse mystery</span><span id="turn">Turn 00</span></div>
+  <div class="game">
+    <section class="left">
+      <div class="scene">
+        <img id="art" src="/scenes/0.jpg" alt="A moonlit lighthouse above a rocky pier">
+        <div class="caption"><div id="chapter" class="caps">Chapter 01</div><h1 id="location">The old pier</h1></div>
+      </div>
+      <div class="mission">
+        <div class="row between"><div class="caps">Objective</div><div class="row steps" aria-hidden="true"><span></span><span></span><span></span><span></span></div></div>
+        <h3 id="goal">Find a way inside</h3>
+        <div class="row inventory wrap"><span class="row"><i data-icon="bag"></i>Inventory</span><div id="bag" class="row wrap"></div></div>
+      </div>
+    </section>
+    <section class="right">
+      <div class="row between"><div class="caps gold row"><i data-icon="spark"></i><span id="engine">Story guide</span></div><button id="hint"><i data-icon="bulb"></i>Hint</button></div>
+      <div id="story" aria-live="polite">
+        <h2 id="ending" hidden></h2>
+        <p id="text">The tide is rising…</p><p id="line" hidden></p>
+      </div>
+      <div id="play">
+        <div class="caps choice-title">What will you do?</div>
+        <div id="choices"></div>
+        <form class="row" id="command">
+          <input type="text" id="input" placeholder="Or type your own action…" aria-label="Your action" maxlength="180" autocomplete="off" required>
+          <button aria-label="Send action"><i data-icon="send"></i></button>
+        </form>
+      </div>
+      <button id="again" class="primary" hidden>Play again<i data-icon="reset"></i></button>
+    </section>
+  </div>
+  <footer class="row between wrap"><span id="saved">Progress saves in this browser</span><button id="how"><i data-icon="info"></i>How to play</button></footer>
+</main>
+<dialog id="modal"><div class="pad"><div class="row between"><h2 id="heading"></h2><button aria-label="Close" class="close"><i data-icon="close"></i></button></div><div id="content"></div></div></dialog>
+<div hidden class="toast" role="status"></div><script type="module" src="/app.js"></script>
+</body></html>

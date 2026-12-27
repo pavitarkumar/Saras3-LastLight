@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: saras3-lastlight
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: "8080"
+      - key: ENABLE_AI
+        value: "0"
